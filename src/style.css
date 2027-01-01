@@ -1,0 +1,13 @@
+html,body,#root{margin:0;height:100%;overflow:hidden;overscroll-behavior:none}
+body{position:fixed;inset:0;font:500 20px/1.55 'Cormorant Garamond',Georgia,serif;color:#40262f}
+h1,h2{margin:0 0 12px;line-height:1.2;font-weight:500}
+.card,.hint,footer{position:absolute;left:16px;right:16px;bottom:calc(20px + env(safe-area-inset-bottom));box-sizing:border-box;text-align:center;animation:in 1.2s both}
+.card,.hint{background:#fff7eee0;border-radius:18px;padding:22px;max-height:55%;overflow:auto}
+.card.middle{bottom:auto;top:50%;translate:0 -50%;max-height:78%}
+.card:not(.middle){max-height:45%}
+.card p{white-space:pre-line}
+button{font:inherit;color:#fff;background:#8f3f5c;border:0;border-radius:40px;padding:13px 30px}
+.hint{margin:0;padding:14px}
+footer{right:30%;text-align:left;text-shadow:0 0 10px #fff,0 0 4px #fff}
+footer h2{font-size:22px}footer p{margin:0}
+@keyframes in{from{opacity:0}}
